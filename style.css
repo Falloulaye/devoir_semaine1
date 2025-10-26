@@ -1,0 +1,72 @@
+body {
+  font-family: "Arial", sans-serif;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+/* ----- En-tête ----- */
+header {
+  background-color: #4a90e2; 
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ----- Barre de navigation ----- */
+nav {
+  background-color: #333;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+}
+
+main {
+  background-color: #f2f2f2;
+  font-size: 18px;
+  padding: 20px;
+}
+
+/* ----- Pied de page ----- */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* ----- Liste ----- */
+li {
+  display: inline-block;
+  width: 120px;
+  text-align: center;
+  margin: 0 5px;
+}
+
+
+h1 {
+  text-align: center;
+  font-family: "Georgia", serif;
+  color: #2c3e50;
+}
+
+/* ----- Paragraphes ----- */
+p {
+  line-height: 1.6;
+}
+/* Réduction de la taille des images */
+img {
+  width: 300px;
+  height: auto; 
+  border-radius: 8px; 
+}
+.page2-img {
+  height: auto;
+    width: 500px;
+    
+}
+.page3-img {
+  height: auto;
+    width: 500px;
+    
+}
